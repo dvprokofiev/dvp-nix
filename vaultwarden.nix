@@ -17,7 +17,7 @@
     environmentFile = config.sops.secrets."vaultwarden_env".path;
     backupDir = "/var/backup/vaultwarden";
     config = {
-      DOMAIN = "https://vault.klaaan.ru";
+      DOMAIN = "https://vault.dvprokofiev.ru";
       SIGNUPS_ALLOWED = false;
       ROCKET_ADDRESS = "127.0.0.1";
       ROCKET_PORT = 8222;
@@ -27,7 +27,7 @@
 
   services.caddy = {
     enable = true;
-    virtualHosts."vault.klaaan.ru".extraConfig = ''
+    virtualHosts."vault.dvprokofiev.ru".extraConfig = ''
       reverse_proxy localhost:8222
     '';
   };
