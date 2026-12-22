@@ -7,7 +7,7 @@
     backend = "docker";
     containers = {
       "seating-backend" = {
-        image = "ghcr.io/dvprokofiev/seating-generator-engine:latest";
+        image = "ghcr.io/dvprokofiev/seating-generator-engine:1.0.0";
         ports = [ "8091:5000" ];
       };
 
