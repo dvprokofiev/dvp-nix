@@ -10,8 +10,9 @@
 
   services.umami = {
     enable = true;
-    settings.APP_SECRET_FILE = config.sops.secrets.umani_secret.path;
   };
+
+  systemd.services.umami.serviceConfig.EnvironmentFile = config.sops.secrets."umami_secret".path;
 
   services.caddy = {
     enable = true;
