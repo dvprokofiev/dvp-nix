@@ -1,14 +1,14 @@
 { config, pkgs, ... }:
 
 {
-  sops.secrets."umani_secret" = {
-    owner = "umani";
-    group = "umani";
+  sops.secrets."umami_secret" = {
+    owner = "root";
+    group = "root";
     mode = "0400";
-    restartUnits = [ "umani.service" ];
+    restartUnits = [ "umami.service" ];
   };
 
-  services.umani = {
+  services.umami = {
     enable = true;
     settings.APP_SECRET_FILE = config.sops.secrets.umani_secret.path;
   };
