@@ -37,6 +37,7 @@
         ./vaultwarden.nix
         ./seating-generator.nix
         ./deployer.nix
+        ./umami.nix
         disko.nixosModules.disko
         (
           {
