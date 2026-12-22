@@ -10,11 +10,7 @@
 
   services.umami = {
     enable = true;
-    settings.APP_SECRET_FILE = "/run/credentials/umami.service/umami_secret";
-  };
-
-  systemd.services.umami.serviceConfig = {
-    LoadCredential = "umami_secret:${config.sops.secrets."umami_secret".path}";
+    settings.APP_SECRET_FILE = config.sops.secrets."umami_secret".path;
   };
 
   services.caddy = {
