@@ -38,6 +38,7 @@
         ./seating-generator.nix
         ./deployer.nix
         ./umami.nix
+        ./monitoring.nix
         disko.nixosModules.disko
         (
           {
